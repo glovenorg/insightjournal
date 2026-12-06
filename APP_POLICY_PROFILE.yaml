@@ -1,0 +1,23 @@
+app_identity:
+  app_name: Insight Journal
+  package_name: org.gloven.insightjournal
+  developer_display_name: Insightful Apps
+  support_email: creatinglove2026@gmail.com
+  privacy_policy_url: https://gloven.org/privacy/insightjournal (placeholder)
+
+target_audience:
+  primary_age_group: "Everyone"
+  includes_children: false
+  family_friendly: false
+
+category: Lifestyle / Productivity
+
+data_practices:
+  collection:
+    - data_type: "Journal Text"
+      purpose: "App Functionality"
+      collected: true
+      storage: "Local Encryption (Recommended)"
+      shared: false
+  sharing:
+    - none: true

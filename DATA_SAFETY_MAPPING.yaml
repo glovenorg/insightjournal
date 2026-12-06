@@ -1,0 +1,9 @@
+mapping:
+  - data_type: "User Content (Journal entries)"
+    collected: true
+    purpose: "Functionality"
+    storage: "Local"
+    shared: false
+
+safety_section_csv_preview:
+  - "No personal data shared. Journal remains on device."
